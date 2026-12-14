@@ -1,0 +1,63 @@
+
+.lesson-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    color: #222222;
+}
+
+.lesson-page button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8264bd;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.lesson-header {
+    margin: 25px 0;
+}
+
+.lesson-header h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.lesson-header h2 {
+    font-size: 20px;
+    margin: 8px 0;
+    color: #666666;
+}
+
+.lesson-sections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.lesson-section {
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-right: 5px solid #8264bd;
+    border-radius: 12px;
+}
+
+.lesson-section h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.lesson-section p {
+    color: #666666;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .lesson-sections {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,62 @@
+
+.question-option,
+.matching-pair,
+.ordering-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.question-option > input[type="text"],
+.matching-pair input,
+.ordering-item input {
+    flex: 1;
+    min-width: 0;
+}
+
+.question-option > input[type="radio"],
+.question-option > input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: #8264bd;
+}
+
+.question-option button,
+.matching-pair button,
+.ordering-item button,
+.create-question-form .form-group > button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 7px;
+    background-color: #8264bd;
+    color: white;
+    cursor: pointer;
+}
+
+.ordering-item span {
+    min-width: 25px;
+    font-weight: bold;
+}
+
+.partial-credit-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.partial-credit-group input {
+    width: 18px;
+    height: 18px;
+    accent-color: #8264bd;
+}
+
+@media (max-width: 600px) {
+    .question-option,
+    .matching-pair,
+    .ordering-item {
+        flex-wrap: wrap;
+    }
+}

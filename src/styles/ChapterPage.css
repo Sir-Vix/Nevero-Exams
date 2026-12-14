@@ -1,0 +1,55 @@
+.chapter-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    color: #222222;
+}
+
+.chapter-page h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.chapter-page h2 {
+    font-size: 22px;
+    margin: 20px 0 15px;
+}
+
+.lessons-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.lesson-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+    border-right: 5px solid #8264bd;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.lesson-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.lesson-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.lesson-card p {
+    margin: 0;
+    font-size: 15px;
+    color: #666666;
+}
+
+@media (max-width: 600px) {
+    .lessons-list {
+        grid-template-columns: 1fr;
+    }
+}

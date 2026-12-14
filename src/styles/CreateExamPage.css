@@ -1,0 +1,81 @@
+
+.create-exam-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    color: #222222;
+}
+
+.create-exam-page > button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8264bd;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.create-exam-header {
+    margin: 25px 0;
+}
+
+.create-exam-header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.create-exam-header p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.create-exam-form {
+    max-width: 650px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-right: 5px solid #8264bd;
+    border-radius: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #8264bd;
+}
+
+.create-exam-form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8264bd;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.create-exam-form button:hover {
+    background-color: #7052aa;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Nevero Exams",
+  "short_name": "Nevero",
+  "description": "منصة إدارة وحل الامتحانات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#171d32",
+  "icons": [
+    {
+      "src": "/icons.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

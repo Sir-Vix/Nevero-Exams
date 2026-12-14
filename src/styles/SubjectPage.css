@@ -1,0 +1,71 @@
+.subject-Page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    color: #222222;
+}
+
+.subject-Page h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subject-Page p {
+    font-size: 16px;
+    color: #666666;
+}
+
+.subject-page button {
+    background-color: #4b83c4;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.supject-page button:hover {
+    background-color: #376da8;
+}
+
+.subject-page h2 {
+    color: #222222;
+    font-size: 24px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+.chapters-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.chapter-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+    border-right: 5px solid #459b78;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.chapter-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.chapter-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #222222;
+}
+
+.chapter-card p {
+    margin: 0;
+    font-size: 15px;
+    color: #666666;
+}

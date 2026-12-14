@@ -1,0 +1,40 @@
+.subject-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+    margin: 15px 0;
+}
+
+.subject-card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #222222;
+}
+
+.subject-card p {
+    margin: 0;
+    font-size: 15px;
+    color: #666666
+}
+
+.subject-card.arabic {
+    border-right: 5px solid #d97757;
+}
+
+.subject-card.english {
+    border-right: 5px solid #4b83c4;
+}
+
+.subject-card.history {
+    border-right: 5px solid #459b78;
+}
+
+.subject-card.programming {
+    border-right: 5px solid #8264bd;
+}
+
+.subject-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
