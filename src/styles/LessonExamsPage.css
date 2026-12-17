@@ -1,0 +1,81 @@
+
+.lesson-exams-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    color: #222222;
+}
+
+.lesson-exams-page button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8264bd;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.exams-header {
+    margin: 25px 0;
+}
+
+.exams-header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.exams-header p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.exams-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.empty-exams {
+    grid-column: 1 / -1;
+    padding: 35px;
+    text-align: center;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+}
+
+.empty-exams h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.empty-exams p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.exam-card {
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-right: 5px solid #8264bd;
+    border-radius: 12px;
+}
+
+.exam-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.exam-card p {
+    color: #666666;
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+    .exams-list {
+        grid-template-columns: 1fr;
+    }
+}

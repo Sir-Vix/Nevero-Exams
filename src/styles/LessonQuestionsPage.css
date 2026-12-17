@@ -1,0 +1,41 @@
+
+.lesson-questions-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+    color: #222222;
+}
+
+.lesson-questions-page button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8264bd;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.lesson-questions-page h1 {
+    font-size: 28px;
+    margin: 25px 0;
+}
+
+.lesson-questions-content {
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-right: 5px solid #8264bd;
+    border-radius: 12px;
+}
+
+.lesson-questions-content h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.lesson-questions-content p {
+    color: #666666;
+    font-size: 16px;
+}

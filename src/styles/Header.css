@@ -1,0 +1,12 @@
+.app-header {
+    width: 100%;
+    padding: 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+}
+
+.app-header h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #222222;
+}
